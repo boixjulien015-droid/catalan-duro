@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalan'Duro - Événement VTT et Randonnée</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Catalan'Duro</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#decouvrez" class="nav-link">Découvrez l'événement</a></li>
+                <li class="nav-item"><a href="#programme" class="nav-link">Programme</a></li>
+                <li class="nav-item"><a href="#lieu" class="nav-link">Lieu</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil / Hero -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Catalan'Duro</h1>
+            <p class="hero-subtitle">Un événement sportif unique : Course VTT • Randonnée • Dual Slalom</p>
+            <a href="#inscriptions" class="cta-button">S'inscrire</a>
+        </div>
+        <div class="hero-image">
+            <!-- Image de l'événement -->
+            <img id="hero-img" src="images/hero-image.jpg" alt="Catalan'Duro - Événement VTT">
+        </div>
+    </section>
+
+    <!-- Section Découvrez le Catalan'Duro -->
+    <section id="decouvrez" class="discover-section">
+        <div class="container">
+            <h2>Découvrez le Catalan'Duro</h2>
+            <div class="discover-grid">
+                <div class="discover-card">
+                    <div class="card-icon">🚴</div>
+                    <h3>Course VTT</h3>
+                    <p>Participez à une course VTT exaltante à travers les magnifiques paysages du Catalan.</p>
+                </div>
+                <div class="discover-card">
+                    <div class="card-icon">🥾</div>
+                    <h3>Randonnée</h3>
+                    <p>Explorez les sentiers pittoresques en randonnée. Une expérience plus tranquille mais tout aussi enrichissante.</p>
+                </div>
+                <div class="discover-card">
+                    <div class="card-icon">⛰️</div>
+                    <h3>Dual Slalom</h3>
+                    <p>Testez vos compétences techniques dans notre parcours de dual slalom. Pour les amateurs de sensations fortes !</p>
+                </div>
+            </div>
+            <!-- Section pour l'affiche -->
+            <div class="poster-section">
+                <h3>L'Affiche de l'événement</h3>
+                <img id="poster-img" src="images/poster.jpg" alt="Affiche Catalan'Duro">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Programme -->
+    <section id="programme" class="programme-section">
+        <div class="container">
+            <h2>Programme de l'événement</h2>
+            <div class="schedule">
+                <div class="schedule-item">
+                    <div class="time">08:00</div>
+                    <div class="activity">Ouverture et accueil des participants</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">09:00</div>
+                    <div class="activity">Début de la Course VTT</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">09:30</div>
+                    <div class="activity">Début de la Randonnée</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">10:00</div>
+                    <div class="activity">Début du Dual Slalom</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">12:00</div>
+                    <div class="activity">Déjeuner et pause</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">13:00</div>
+                    <div class="activity">Remise des prix et cérémonies</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">15:00</div>
+                    <div class="activity">Fermeture de l'événement</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Lieu / Google Maps -->
+    <section id="lieu" class="location-section">
+        <div class="container">
+            <h2>Lieu de Rendez-vous</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2955.5019379644846!2d2.8936!3d42.6387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a6f8b1e5e5e5e5%3A0x5e5e5e5e5e5e5e5e!2sCatal%C3%A1n!5e0!3m2!1sfr!2sfr!4v1234567890123" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p class="location-info">Modifiez l'adresse du lieu dans le code iframe ou utilisez Google Maps pour générer votre propre embed code.</p>
+        </div>
+    </section>
+
+    <!-- Section Inscriptions -->
+    <section id="inscriptions" class="registration-section">
+        <div class="container">
+            <h2>S'inscrire à l'événement</h2>
+            <p class="registration-intro">Choisissez l'activité à laquelle vous souhaitez participer :</p>
+            <div class="registration-buttons">
+                <a href="#contact" class="register-btn course-btn">
+                    <span class="btn-icon">🚴</span>
+                    <span class="btn-text">Je m'inscris à la Course VTT</span>
+                </a>
+                <a href="#contact" class="register-btn hiking-btn">
+                    <span class="btn-icon">🥾</span>
+                    <span class="btn-text">Je m'inscris à la Randonnée</span>
+                </a>
+                <a href="#contact" class="register-btn slalom-btn">
+                    <span class="btn-icon">⛰️</span>
+                    <span class="btn-text">Je m'inscris au Dual Slalom</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Entrez votre numéro">
+                        </div>
+                        <div class="form-group">
+                            <label for="activity">Activité d'intérêt *</label>
+                            <select id="activity" name="activity" required>
+                                <option value="">-- Sélectionnez une activité --</option>
+                                <option value="course">Course VTT</option>
+                                <option value="randonnee">Randonnée</option>
+                                <option value="slalom">Dual Slalom</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Votre message..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Envoyer</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Nos Coordonnées</h3>
+                    <div class="info-item">
+                        <span class="info-label">📧 Email :</span>
+                        <p><a href="mailto:contact@catalanduro.com">contact@catalanduro.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">📱 Téléphone :</span>
+                        <p><a href="tel:+33612345678">+33 6 12 34 56 78</a></p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">📍 Adresse :</span>
+                        <p>Catalan, France</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">🕐 Horaires :</span>
+                        <p>Du lundi au vendredi : 9h-18h<br>Samedi : 10h-16h</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Catalan'Duro - Tous droits réservés</p>
+            <p>Créé avec passion pour les amateurs de VTT et de randonnée</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
